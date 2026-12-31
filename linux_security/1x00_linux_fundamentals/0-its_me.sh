@@ -1,3 +1,3 @@
 #!/bin/bash
-#problem
+echo "root1"
 whoami
